@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/NewsSphere/static/css/main.dc4d6ff2.css",
-    "main.js": "/NewsSphere/static/js/main.ba701d99.js",
+    "main.js": "/NewsSphere/static/js/main.ef43df26.js",
     "static/js/453.49c13d3b.chunk.js": "/NewsSphere/static/js/453.49c13d3b.chunk.js",
     "static/media/loading.gif": "/NewsSphere/static/media/loading.d8b18d7c4a1ba8e15756.gif",
     "index.html": "/NewsSphere/index.html",
     "main.dc4d6ff2.css.map": "/NewsSphere/static/css/main.dc4d6ff2.css.map",
-    "main.ba701d99.js.map": "/NewsSphere/static/js/main.ba701d99.js.map",
+    "main.ef43df26.js.map": "/NewsSphere/static/js/main.ef43df26.js.map",
     "453.49c13d3b.chunk.js.map": "/NewsSphere/static/js/453.49c13d3b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dc4d6ff2.css",
-    "static/js/main.ba701d99.js"
+    "static/js/main.ef43df26.js"
   ]
 }

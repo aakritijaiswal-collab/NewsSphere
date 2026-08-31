@@ -38,10 +38,9 @@ export class News extends Component {
     let url;
 
     if (this.props.searchQuery) {
-
-      url = `https://newsapi.org/v2/everything?q=${encodeURIComponent(this.props.searchQuery)}&language=en&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page}&pageSize=${this.props.pageSize}`;
+      url = `/api/news?searchQuery=${encodeURIComponent(this.props.searchQuery)}&page=${this.state.page}&pageSize=${this.props.pageSize}`;
     } else {
-      url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page}&pageSize=${this.props.pageSize}`;
+      url = `/api/news?country=${this.props.country}&category=${this.props.category}&page=${this.state.page}&pageSize=${this.props.pageSize}`;
     }
     this.setState({ loading: true });
 
@@ -72,7 +71,7 @@ export class News extends Component {
   };
   fetchMoreData = async () => {
 
-    const url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page + 1}&pageSize=${this.props.pageSize}`;
+    const url = `/api/news?country=${this.props.country}&category=${this.props.category}&page=${this.state.page + 1}&pageSize=${this.props.pageSize}`;
     this.setState({ page: this.state.page + 1 })
 
     let data = await fetch(url);

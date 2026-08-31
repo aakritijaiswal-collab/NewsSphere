@@ -20,7 +20,7 @@ export default async function handler(req, res) {
   try {
     const response = await fetch(url, {
       headers: {
-        "X-Api-Key": process.env.d716a8a895a1429b9f98b07b0721e015
+        "X-Api-Key": process.env.NEWS_API_KEY
       }
     });
 

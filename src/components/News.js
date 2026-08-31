@@ -12,7 +12,7 @@ export class News extends Component {
     category: 'general'
   }
 
-  static defaultProps = {
+  static propsTypes = {
     country: PropTypes.string,
     pageSize: PropTypes.number,
     category: PropTypes.string
@@ -39,9 +39,9 @@ export class News extends Component {
 
     if (this.props.searchQuery) {
 
-      url = `https://newsapi.org/v2/everything?q=${encodeURIComponent(this.props.searchQuery)}&language=en&apiKey=46b4a1fe82764b0289cc3822267f2651&page=${this.state.page}&pageSize=${this.props.pageSize}`;
+      url = `https://newsapi.org/v2/everything?q=${encodeURIComponent(this.props.searchQuery)}&language=en&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page}&pageSize=${this.props.pageSize}`;
     } else {
-      url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=46b4a1fe82764b0289cc3822267f2651&page=${this.state.page}&pageSize=${this.props.pageSize}`;
+      url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page}&pageSize=${this.props.pageSize}`;
     }
     this.setState({ loading: true });
 
@@ -72,7 +72,7 @@ export class News extends Component {
   };
   fetchMoreData = async () => {
 
-    const url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=46b4a1fe82764b0289cc3822267f2651&page=${this.state.page + 1}&pageSize=${this.props.pageSize}`;
+    const url = `https://newsapi.org/v2/top-headlines?country=${this.props.country}&category=${this.props.category}&apiKey=d716a8a895a1429b9f98b07b0721e015&page=${this.state.page + 1}&pageSize=${this.props.pageSize}`;
     this.setState({ page: this.state.page + 1 })
 
     let data = await fetch(url);
